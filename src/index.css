@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  color-scheme: dark;
+  color-scheme: light;
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   scroll-behavior: smooth;
 }
@@ -12,10 +12,20 @@ html {
   scroll-behavior: smooth;
 }
 
+html.dark {
+  color-scheme: dark;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+html.dark body {
   background: #050816;
+  color: #e2e8f0;
 }
 
 body::before {
@@ -25,6 +35,10 @@ body::before {
   background: radial-gradient(circle at 20% 10%, rgba(56, 189, 248, 0.12), transparent 18%), radial-gradient(circle at 85% 20%, rgba(168, 85, 247, 0.12), transparent 14%);
   pointer-events: none;
   z-index: -1;
+}
+
+html.dark body::before {
+  background: radial-gradient(circle at 20% 10%, rgba(56, 189, 248, 0.12), transparent 18%), radial-gradient(circle at 85% 20%, rgba(168, 85, 247, 0.12), transparent 14%);
 }
 
 @layer base {
@@ -49,7 +63,10 @@ body::before {
 
 @layer components {
   .glass-card {
-    @apply rounded-3xl border border-white/10 bg-slate-900/70 p-8 shadow-glow backdrop-blur-xl;
+    @apply rounded-3xl border border-slate-200/10 bg-slate-100/70 p-8 shadow-glow backdrop-blur-xl text-slate-950;
+  }
+  html.dark .glass-card {
+    @apply border-white/10 bg-slate-900/70 text-slate-100;
   }
 }
 
