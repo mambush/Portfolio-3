@@ -1,0 +1,137 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f6f9fc;
+  color: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  line-height: 1.75;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.site-header {
+  background: linear-gradient(135deg, #024e92 0%, #0b3c68 100%);
+  color: white;
+  padding: 2rem 0;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3.1vw, 3.25rem);
+  max-width: 12ch;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.section {
+  padding: 3rem 0;
+}
+
+.about-card,
+.contact-card {
+  background: white;
+  border-radius: 1.25rem;
+  box-shadow: 0 25px 65px rgba(15, 23, 42, 0.08);
+  padding: 2rem;
+}
+
+.section h2 {
+  margin-top: 0;
+  font-size: 2rem;
+  letter-spacing: -0.04em;
+}
+
+.section p {
+  margin: 1rem 0;
+  max-width: 72ch;
+}
+
+.skills-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.skill-cards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.skill-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.skill-card h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.skill-card p {
+  margin: 0.85rem 0 0;
+  color: #475569;
+}
+
+.contact-card a {
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.site-footer {
+  padding: 1.75rem 0;
+  color: #475569;
+}
+
+@media (max-width: 720px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .site-header {
+    padding: 1.5rem 0;
+  }
+}
