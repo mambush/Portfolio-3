@@ -41,7 +41,7 @@ const Navbar = ({ activeSection, theme, setTheme }: NavbarProps) => {
             type="button"
             aria-label="Toggle theme"
             onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200/10 bg-slate-100/80 text-slate-900 transition hover:border-sky-400/50 hover:text-sky-500 dark:border-white/10 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:text-sky-300"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-300/20 bg-slate-200/70 text-slate-800 transition hover:border-sky-400/40 hover:text-slate-950 dark:border-white/10 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:text-sky-300"
           >
             {theme === 'dark' ? '☀' : '🌙'}
           </button>
